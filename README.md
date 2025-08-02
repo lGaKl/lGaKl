@@ -44,9 +44,8 @@ I'm a dedicated computer science student with a strong passion for software deve
 
 ---
 
-## 🚀 En ce moment j’apprends...
-- Lit : Je suis actuellement en train d’apprendre Lit afin de créer des composants web réutilisables, légers et performants. (https://lit.dev/)
-
+## 🚀 Currently learning...
+- Lit: I'm currently learning Lit to create reusable, lightweight, and high-performance web components. (https://lit.dev/)
 ---
 
 ## 🎾 Outside of Coding
